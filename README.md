@@ -8,7 +8,8 @@ For a detailled descriptions of the study corresponding to this repository, see 
 
 The data that was used to train F0 estimation models and to run experiments is available on a dryad repository: https://doi.org/10.5061/dryad.prr4xgxw8
 
-If you use this repository, please cite the associated journal publication.
+If you use this repository, please cite the associated journal publication:
+Best, Paul, et al. "Bioacoustic fundamental frequency estimation: a cross-species dataset and deep learning baseline." Bioacoustics 34.4 (2025): 419-446.
 
 ## How to use a pretrained model to analyse your own recordings
 - Clone the repo locally
